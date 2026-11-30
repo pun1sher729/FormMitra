@@ -1,0 +1,12 @@
+{
+  "version": "2026-11",
+  "source": {
+    "url": "https://www.eci.gov.in/Documents/Final-ER-FAQ.pdf",
+    "page": "pp. 11-12 (Q13-Q15), p. 17 (Q36)",
+    "checked": "2026-11-29",
+    "note": "Qualifying dates: RP Act 1950 s.14(b) as amended by the Election Laws (Amendment) Act 2021 (No. 49 of 2021), s.2; Registration of Electors Rules 1960 r.26(1-A) (S.O. 2802(E), 17-6-2022, w.e.f. 1-8-2022). Minimum age 18 on a qualifying date (ECI FAQ Q36). Advance Form 6 applications are allowed from anyone turning 18 on any of the year's four qualifying dates (ECI FAQ Q13-Q14; ECI/PN/64/2022); they are disposed of in the first month of the relevant quarter (Q15). The validator reports such applicants as eligible from a later date rather than blocking them. The Form 6 guidelines PDF states none of this.",
+    "statute_url": "https://prsindia.org/files/bills_acts/acts_parliament/2021/The%20Election%20Laws%20(Amendment)%20Act,%202021.pdf"
+  },
+  "qualifying_dates": ["01-01", "04-01", "07-01", "10-01"],
+  "minimum_age": 18
+}

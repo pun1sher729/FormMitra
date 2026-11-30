@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+backend/app/audio_cache/
+data/
+*.sqlite3
+*.sqlite3-*
+.ruff_cache/
+**/specs/
+
+FormMitra_Government_Voice_Agent_Complete_Specs.docx
+transcript.txt
+
+# Local machine-specific Compose overrides (e.g. corporate CA)
+docker-compose.override.yml
+
+# Internal planning docs (kept locally, not published).
+docs/specs/
+docs/filler-plan/
+docs/demo-script.md
+docs/deck-outline.md

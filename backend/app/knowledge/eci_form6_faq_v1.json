@@ -1,0 +1,24 @@
+{
+  "version": "eci-form6-faq-demo-2026-11",
+  "reviewed": "2026-11-27",
+  "implementation": "backend.app.rag_agent:retrieve_form6_faq",
+  "document": "form6_faq_chunks.md",
+  "chunking": "Each level-2 Markdown section is exactly one chunk.",
+  "agent": "LangGraph ReAct via langchain.agents.create_agent",
+  "tools": ["retrieve_form6_faq"],
+  "topics": [
+    "form-choice",
+    "aadhaar",
+    "photo",
+    "ordinary-residence",
+    "documents",
+    "age",
+    "language",
+    "relative",
+    "self-attested",
+    "epic",
+    "submission",
+    "constituency"
+  ],
+  "fallback": "When no reviewed card applies, FormMitra states that it cannot verify the requirement and directs the user to the ECI portal or ERO."
+}

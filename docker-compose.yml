@@ -1,0 +1,39 @@
+# Start FormMitra with one command:
+#   docker compose up --build
+# then open http://localhost:7860
+#
+# No keys are needed to start: the app opens and the text conversation works.
+# Live voice needs SARVAM_API_KEY; without it the app shows "Add
+# SARVAM_API_KEY to enable live voice." To add keys, copy .env.example to .env.
+services:
+  formmitra:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # Optional: the app starts without a .env file.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: sqlite:////data/formmitra.sqlite3
+      APP_PORT: "7860"
+    ports:
+      - "${APP_PORT:-7860}:7860"
+    volumes:
+      - formmitra-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7860/api/health', timeout=3)",
+        ]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  formmitra-data:

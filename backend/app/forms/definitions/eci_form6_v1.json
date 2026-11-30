@@ -1,0 +1,14 @@
+{
+  "form_id": "eci_form6_v1",
+  "version": "eci-form6-demo-2026-11",
+  "agency": "Election Commission of India",
+  "title": "Form 6 - Application Form for New Voters",
+  "output": "FormMitra-assisted draft summary only",
+  "official_form_url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+  "official_guidelines_url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+  "reviewed": "2026-11-27",
+  "writable": true,
+  "submission_supported": false,
+  "identity_numbers_collected": false,
+  "implementation": "backend.app.domain:FIELDS"
+}

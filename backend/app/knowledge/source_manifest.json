@@ -1,0 +1,25 @@
+{
+  "manifest_version": 1,
+  "checked": "2026-11-27",
+  "notice": "These reviewed copies do not guarantee the latest applicable workflow in every jurisdiction or revision campaign. Verify current instructions on the official portal.",
+  "sources": [
+    {
+      "id": "eci-form6",
+      "title": "ECI Form 6 - Application Form for New Voters",
+      "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+      "local_path": "sources/Form_6_English.pdf",
+      "sha256": "2d89e57e2e530989e628872a19c1334a0d968e081ffb542c55e9336ca714a179",
+      "pages": 2,
+      "applicability": "Field mapping, declarations and proof categories"
+    },
+    {
+      "id": "eci-form6-guidelines",
+      "title": "Guidelines for Filling up Form 6",
+      "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+      "local_path": "sources/Form-6_en.pdf",
+      "sha256": "1cd0a6fde1d8d3ec88da9b17e6e66904e39b9558e58d4d2c8058d5afaa94b4dc",
+      "pages": 1,
+      "applicability": "Completion rules, photograph, residence and spelling guidance"
+    }
+  ]
+}
